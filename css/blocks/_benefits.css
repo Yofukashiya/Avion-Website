@@ -12,19 +12,19 @@
 }
 
 .benefits__item--next {
-	background-image: url("../../img/benefits-1.svg");
+	background-image: url("../img/benefits-1.svg");
 }
 
 .benefits__item--made {
-	background-image: url("../../img/benefits-2.svg");
+	background-image: url("../img/benefits-2.svg");
 }
 
 .benefits__item--prices {
-	background-image: url("../../img/benefits-3.svg");
+	background-image: url("../img/benefits-3.svg");
 }
 
 .benefits__item--packaging {
-	background-image: url("../../img/benefits-4.svg");
+	background-image: url("../img/benefits-4.svg");
 }
 
 .benefits__subtitle {

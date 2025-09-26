@@ -25,7 +25,7 @@
 	position: absolute;
 	z-index: 2;
 	inset: -1px;
-	background-image: url("../../img/check.svg");
+	background-image: url("../img/check.svg");
 	background-position: center;
 	background-size: cover;
 	background-repeat: no-repeat;

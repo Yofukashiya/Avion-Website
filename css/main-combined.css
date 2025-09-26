@@ -1009,19 +1009,19 @@ input[type="number"]::-webkit-inner-spin-button {
 }
 
 .benefits__item--next {
-	background-image: url("../../img/benefits-1.svg");
+	background-image: url("../img/benefits-1.svg");
 }
 
 .benefits__item--made {
-	background-image: url("../../img/benefits-2.svg");
+	background-image: url("../img/benefits-2.svg");
 }
 
 .benefits__item--prices {
-	background-image: url("../../img/benefits-3.svg");
+	background-image: url("../img/benefits-3.svg");
 }
 
 .benefits__item--packaging {
-	background-image: url("../../img/benefits-4.svg");
+	background-image: url("../img/benefits-4.svg");
 }
 
 .benefits__subtitle {
@@ -1367,7 +1367,7 @@ input[type="number"]::-webkit-inner-spin-button {
 }
 
 .inner-hero--all {
-	background-image: url("../../img/all-bg.jpg");
+	background-image: url("../img/all-bg.jpg");
 }
 
 .inner-hero__content {
@@ -1473,7 +1473,7 @@ input[type="number"]::-webkit-inner-spin-button {
 	position: absolute;
 	z-index: 2;
 	inset: -1px;
-	background-image: url("../../img/check.svg");
+	background-image: url("../img/check.svg");
 	background-position: center;
 	background-size: cover;
 	background-repeat: no-repeat;
